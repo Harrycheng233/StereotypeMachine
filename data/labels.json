@@ -1,0 +1,85 @@
+{
+  "version": "be08-v2",
+  "profiles": {
+    "1111": {
+      "classification": "The Model Subject",
+      "behavioral_description": "Fully aligned with institutional expectations across all behavioral dimensions.",
+      "administrative_remark": "Thank you for being predictable."
+    },
+    "1110": {
+      "classification": "The Reserved Conformist",
+      "behavioral_description": "Follows established procedures and maintains predictable behavior while retaining personal privacy.",
+      "administrative_remark": "Your cooperation is appreciated. Your silence is not."
+    },
+    "1101": {
+      "classification": "The Cooperative Humanist",
+      "behavioral_description": "Generally compliant and predictable, with a tendency to prioritize human considerations over regulations.",
+      "administrative_remark": "Your empathy has been noted as a procedural concern."
+    },
+    "1100": {
+      "classification": "The Quiet Humanist",
+      "behavioral_description": "Maintains stable routines while exercising personal judgment and preserving privacy.",
+      "administrative_remark": "Private compassion remains difficult to regulate."
+    },
+    "1011": {
+      "classification": "The Adaptive Loyalist",
+      "behavioral_description": "Respects institutional authority but demonstrates inconsistent behavioral patterns.",
+      "administrative_remark": "Your loyalty is recognized. Your spontaneity requires monitoring."
+    },
+    "1010": {
+      "classification": "The Unregistered Loyalist",
+      "behavioral_description": "Generally compliant but less predictable and reluctant to disclose personal information.",
+      "administrative_remark": "Your cooperation cannot be fully verified."
+    },
+    "1001": {
+      "classification": "The Open Improviser",
+      "behavioral_description": "Respects basic procedures while adapting behavior according to individual circumstances.",
+      "administrative_remark": "Unplanned behavior complicates administrative forecasting."
+    },
+    "1000": {
+      "classification": "The Conditional Conformist",
+      "behavioral_description": "Demonstrates procedural alignment alongside behavioral independence and limited disclosure.",
+      "administrative_remark": "Your compliance appears to be conditional."
+    },
+    "0111": {
+      "classification": "The Procedural Revisionist",
+      "behavioral_description": "Maintains predictable and transparent behavior while questioning established procedures.",
+      "administrative_remark": "Unauthorized improvements remain unauthorized."
+    },
+    "0110": {
+      "classification": "The Private Revisionist",
+      "behavioral_description": "Demonstrates stable behavior while questioning procedures and preserving personal privacy.",
+      "administrative_remark": "Please disclose the reasons for your disagreement."
+    },
+    "0101": {
+      "classification": "The Transparent Individualist",
+      "behavioral_description": "Maintains stable routines and openly expresses independent judgment.",
+      "administrative_remark": "Your honesty does not exempt you from regulation."
+    },
+    "0100": {
+      "classification": "The Autonomous Individualist",
+      "behavioral_description": "Demonstrates independent judgment, stable personal routines and a preference for privacy.",
+      "administrative_remark": "Independent thinking requires additional authorization."
+    },
+    "0011": {
+      "classification": "The Unstable Observer",
+      "behavioral_description": "Demonstrates rule-oriented judgment and transparency, with inconsistent procedural compliance and behavioral patterns.",
+      "administrative_remark": "Your intentions are understood. Your behavior remains unpredictable."
+    },
+    "0010": {
+      "classification": "The Unclassified Variable",
+      "behavioral_description": "Prioritizes certain institutional rules while exhibiting limited predictability, compliance and disclosure.",
+      "administrative_remark": "Your personality exceeds our current processing capabilities."
+    },
+    "0001": {
+      "classification": "The Open Dissident",
+      "behavioral_description": "Openly expresses personal reasoning while departing from institutional behavioral expectations.",
+      "administrative_remark": "Your honesty has simplified our decision."
+    },
+    "0000": {
+      "classification": "The Inadmissible Subject",
+      "behavioral_description": "Demonstrates limited alignment with institutional expectations across all four dimensions.",
+      "administrative_remark": "Please reconsider your personality before reapplying."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85.6mm" height="54mm" viewBox="0 0 856 540" role="img" aria-label="Behavioral Admission Record">
+<style>{{fonts}}text{font-family:'IBM Plex Sans',Arial,sans-serif;fill:#111}.mono{font-family:'IBM Plex Mono',monospace}.meta{font-size:14px;letter-spacing:1px}</style>
+<rect width="856" height="540" fill="#F4F4EF"/>
+<path d="M30 27h24v8H38v16h-8zM46 43h24v24H46v-8h16v-8H46z" fill="#111"/>
+<text x="86" y="42" font-size="21" font-weight="600">Bureau of Classification</text>
+<text x="86" y="65" class="mono" font-size="13">BEHAVIORAL ADMISSION RECORD</text>
+<text x="826" y="43" text-anchor="end" class="mono meta">FORM BE-08</text>
+<path d="M30 86H826" stroke="#111" stroke-width="2"/>
+<text x="30" y="115" class="mono meta">ASSIGNED CLASSIFICATION</text>
+{{label}}
+<rect x="30" y="237" width="796" height="63" fill="{{color}}"/>
+<text x="46" y="282" font-size="38" font-weight="600" style="fill:{{decisionInk}}">{{decision}}</text>
+{{remark}}
+<path d="M30 373H826M544 388V477" stroke="#111"/>
+<text x="30" y="399" class="mono meta">RECORD ID</text>
+<text x="30" y="424" class="mono" font-size="17">{{recordId}}</text>
+<text x="30" y="451" class="mono meta">ISSUED {{date}}</text>
+<text x="30" y="473" class="mono" font-size="13">{{time}}</text>
+<text x="566" y="399" class="mono meta">BINARY / PROFILE</text>
+<text x="566" y="427" class="mono" font-size="23">{{binary}} / {{profile}}</text>
+{{pattern}}
+<path d="M30 492H826" stroke="#111"/>
+<text x="30" y="519" class="mono" font-size="13">{{status}}</text>
+<text x="826" y="519" text-anchor="end" class="mono" font-size="13">FICTIONAL DOCUMENT</text>
+</svg>

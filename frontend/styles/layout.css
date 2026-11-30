@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.exhibition { min-height: 100dvh; display: flex; flex-direction: column; }
+.site-header { height: var(--header-height); flex: 0 0 var(--header-height); display: flex; align-items: center; justify-content: space-between; margin-inline: var(--gutter); border-bottom: 2px solid var(--ink); gap: var(--space-8); }
+.institution { display: flex; align-items: center; gap: var(--space-4); text-decoration: none; color: inherit; font-size: 20px; font-weight: var(--semibold); line-height: 1.05; letter-spacing: -.025em; }
+.institution-mark { width: 36px; height: 36px; flex: none; }
+.header-register { display: flex; align-items: center; }
+.stage { padding: var(--space-8) var(--gutter) 0; flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.screen { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); flex: 1; min-height: 0; }
+.notice-row { height: var(--notice-height); flex: 0 0 var(--notice-height); display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.notice-row p { font-size: 13px; color: var(--denied); }
+.site-footer { min-height: var(--footer-height); flex: 0 0 var(--footer-height); margin-inline: var(--gutter); border-top: var(--border); display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); }
+.project-signature { color: var(--muted); font-size: 10px; }
+.project-signature span { padding-inline: var(--space-2); }
+.preview-mark { font-size: 10px; }
+.restart-control { min-height: var(--footer-height); flex: 0 0 var(--footer-height); margin-inline: var(--gutter); display: flex; align-items: center; justify-content: flex-start; }
+@media (min-width: 900px) and (min-height: 690px) { .exhibition { height: 100dvh; } }
+@media (max-width: 899px), (max-height: 689px) {
+  :root { --header-height: 84px; --footer-height: 64px; --grid-gap: 16px; --type-meta: 10px; }
+  .exhibition { min-height: 100dvh; }
+  .stage { padding-top: 24px; }
+  .screen { min-height: 480px; }
+  .header-register { max-width: 50%; text-align: right; }
+  .site-footer { flex-wrap: wrap; padding-block: 16px; }
+  .preview-mark { order: 3; flex: 0 0 100%; }
+  .institution { font-size: 17px; }
+  .institution-mark { width: 30px; height: 30px; }
+  .notice-row { height: auto; min-height: 44px; flex-basis: auto; margin-block: 4px; }
+}

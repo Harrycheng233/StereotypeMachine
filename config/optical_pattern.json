@@ -1,0 +1,27 @@
+{
+  "version": "stm-optical-v1",
+  "width": 960,
+  "height": 360,
+  "quiet_zone": 48,
+  "border": 18,
+  "cells": {"count": 8, "x": 60, "y": 132, "width": 84, "height": 96, "gap": 24},
+  "markers": [
+    {"x": 60, "y": 48, "width": 48, "height": 48, "bit": 1},
+    {"x": 852, "y": 48, "width": 48, "height": 48, "bit": 0},
+    {"x": 852, "y": 264, "width": 48, "height": 48, "bit": 0},
+    {"x": 60, "y": 264, "width": 48, "height": 48, "bit": 0}
+  ],
+  "white_references": [[450, 54, 60, 36], [450, 270, 60, 36]],
+  "decoder": {
+    "sample_inset": 0.22,
+    "min_area_fraction": 0.035,
+    "min_long_edge_px": 180,
+    "min_short_edge_px": 65,
+    "min_contrast": 75,
+    "max_white_ratio": 0.12,
+    "min_black_ratio": 0.88,
+    "min_sharpness": 30,
+    "max_mean_white": 0.22,
+    "min_mean_black": 0.78
+  }
+}

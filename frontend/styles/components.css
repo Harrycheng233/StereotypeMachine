@@ -1,0 +1,19 @@
+button { color: inherit; cursor: pointer; border-radius: 0; }
+button:disabled { cursor: default; opacity: .4; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
+.exhibition button { border: 0; }
+.action-primary { display: flex; align-items: center; justify-content: space-between; gap: 32px; background: var(--ink); color: var(--paper); padding: 20px 24px; min-height: 70px; min-width: 300px; text-align: left; font-size: 20px; font-weight: var(--medium); }
+.action-primary > span:last-child { font-family: var(--mono); font-size: 30px; font-weight: var(--regular); line-height: 1; }
+.action-primary:hover:not(:disabled) { background: var(--processing); color: var(--ink); }
+.action-text { background: transparent; padding: 10px 0; font-size: 12px; line-height: 1.5; }
+.action-text:hover:not(:disabled) { text-decoration: underline; text-underline-offset: 4px; }
+.question-progress { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; width: 180px; }
+.question-progress span { height: 4px; background: var(--rule); }
+.question-progress span.complete { background: var(--ink); }
+.dimension-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
+.dimension h3 { font-size: 12px; line-height: 1.2; font-weight: var(--medium); letter-spacing: -.015em; }
+.dimension-status { font: 10px/1.4 var(--mono); color: var(--muted); margin-top: 8px; }
+.score-meter { display: flex; gap: 4px; margin-top: 12px; }
+.score-meter span { display: block; flex: 1; height: 6px; background: var(--rule); }
+.score-meter .filled { background: var(--ink); }
+@media(max-width:599px) { .action-primary { min-width: 0; width: 100%; font-size: 18px; } .dimension-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; } }

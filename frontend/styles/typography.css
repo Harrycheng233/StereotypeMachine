@@ -1,0 +1,11 @@
+@font-face { font-family: "IBM Plex Sans"; src: url("../assets/fonts/IBMPlexSans-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../assets/fonts/IBMPlexSans-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../assets/fonts/IBMPlexSans-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../assets/fonts/IBMPlexMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+html { font-family: var(--sans); font-size: 16px; color: var(--ink); background: var(--paper); }
+body { margin: 0; font-weight: var(--regular); -webkit-font-smoothing: antialiased; }
+button, input { font: inherit; }
+h1, h2, h3, p { margin: 0; }
+button, a { -webkit-tap-highlight-color: transparent; }
+.mono { font: var(--regular) var(--type-meta)/1.5 var(--mono); letter-spacing: var(--tracking-meta); text-transform: uppercase; }
+.exhibition h1, .exhibition h2 { font-weight: var(--medium); letter-spacing: var(--tracking-display); }

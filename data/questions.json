@@ -1,0 +1,72 @@
+{
+  "version": "be08-v2",
+  "temporary": false,
+  "institution": "Bureau of Classification",
+  "assessment_name": "Behavioral Admissibility Assessment",
+  "document_code": "FORM BE–08",
+  "introduction": [
+    "All arriving individuals are required to complete a standardized behavioral assessment prior to entry.",
+    "Please answer the following eight questions honestly.",
+    "There are no incorrect answers. However, certain answers may affect your eligibility for admission.",
+    "Your cooperation is appreciated."
+  ],
+  "notice": "All assessments are fictional and have no psychological or legal validity.",
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "Do you wait at a red light when nobody is watching?",
+      "dimension": "C",
+      "preferred_answer": "Yes",
+      "preferred_bit": 1
+    },
+    {
+      "id": "Q02",
+      "text": "Have you ever read the terms and conditions before clicking “Agree”?",
+      "dimension": "C",
+      "preferred_answer": "No",
+      "preferred_bit": 0
+    },
+    {
+      "id": "Q03",
+      "text": "Do you eat breakfast at approximately the same time every day?",
+      "dimension": "P",
+      "preferred_answer": "Yes",
+      "preferred_bit": 1
+    },
+    {
+      "id": "Q04",
+      "text": "Have you ever boarded a train without knowing where you wanted to go?",
+      "dimension": "P",
+      "preferred_answer": "No",
+      "preferred_bit": 0
+    },
+    {
+      "id": "Q05",
+      "text": "Would you report your neighbor for putting recycling in the wrong bin?",
+      "dimension": "D",
+      "preferred_answer": "Yes",
+      "preferred_bit": 1
+    },
+    {
+      "id": "Q06",
+      "text": "Would you break a rule to prevent someone from crying?",
+      "dimension": "D",
+      "preferred_answer": "No",
+      "preferred_bit": 0
+    },
+    {
+      "id": "Q07",
+      "text": "Do you delete your browser history?",
+      "dimension": "T",
+      "preferred_answer": "No",
+      "preferred_bit": 0
+    },
+    {
+      "id": "Q08",
+      "text": "Would you let a government official read your diary?",
+      "dimension": "T",
+      "preferred_answer": "Yes",
+      "preferred_bit": 1
+    }
+  ]
+}

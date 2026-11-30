@@ -1,0 +1,29 @@
+/* Motion is limited to UI typography and confirmed processing states. */
+.action-primary, .answer { transition: color var(--duration-control) var(--motion-linear), background-color var(--duration-control) var(--motion-linear); }
+/* Optical form and all its ancestors remain static while waiting. */
+.encoding-screen, .code-viewport, .optical, .optical * { animation: none !important; transition: none !important; transform: none !important; opacity: 1 !important; filter: none !important; }
+@keyframes target-sweep { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+body[data-screen="processing"] .process-target { animation: target-sweep 1400ms linear infinite; }
+body[data-screen="intro"] .process-target { animation: target-sweep 1400ms linear infinite; }
+.opening-eye { position: fixed; z-index: 10; width: min(360px,32vw); height: min(270px,24vw); left: calc(50% - min(180px,16vw)); top: calc(50% - min(135px,12vw)); color: var(--ink); pointer-events: none; transform-origin: center; }
+.opening-eye svg { display: block; width: 100%; height: 100%; transform-origin: center; }
+.opening-active .title-eye { visibility: hidden; }
+.process-binary { font-variant-numeric: tabular-nums; }
+.processing-screen { position: relative; isolation: isolate; }
+.processing-screen > :not(.machine-noise) { position: relative; z-index: 2; }
+.machine-noise { position: absolute; inset: 0; overflow: hidden; z-index: 1; pointer-events: none; contain: strict; }
+.machine-tiles { position: absolute; right: 0; top: 12%; width: 42%; height: 60%; display: grid; grid-template-columns: repeat(8,1fr); grid-template-rows: repeat(8,1fr); gap: 3px; }
+.machine-tiles i { display: block; background: transparent; }
+.machine-tiles .pixel-lit { background: var(--processing); opacity: .7; }
+.machine-tiles .pixel-dead { background: #242522; border-top: 2px solid #46483c; }
+.machine-tiles .pixel-split { background: repeating-linear-gradient(0deg,#69705a 0 2px,#111 2px 7px); }
+.machine-ghosts { position: absolute; inset: 0; color: var(--processing); }
+.machine-ghosts span { position: absolute; white-space: pre; font: 500 var(--copy-size)/.94 var(--mono); letter-spacing: -.06em; opacity: .22; }
+@keyframes type-fault {
+  0%, 27%, 34%, 69%, 76%, 100% { transform: translate(0); clip-path: inset(0); }
+  28%, 31% { transform: translate(-12px,2px); clip-path: inset(12% 0 29%); }
+  70%, 73% { transform: translate(10px,-2px); clip-path: inset(31% 0 8%); }
+}
+.machine-running:not(.machine-settled) .process-body h1 { animation: type-fault 1800ms steps(1,end) infinite; }
+.machine-settled .process-target { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

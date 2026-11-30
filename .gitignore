@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+firmware/scanner/wifi_config.h
+Chris/
+runtime/
+tests/sample_images/*
+!tests/sample_images/.gitkeep
+*.log
+output/
+tmp/
+.DS_Store
+Thumbs.db

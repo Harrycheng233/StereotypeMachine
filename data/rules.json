@@ -1,0 +1,45 @@
+{
+  "version": "be08-v2",
+  "dimensions": [
+    {
+      "id": "C",
+      "key": "compliance",
+      "name": "Compliance",
+      "definition": "Adherence to institutional rules and procedures."
+    },
+    {
+      "id": "P",
+      "key": "predictability",
+      "name": "Predictability",
+      "definition": "Consistency and predictability of individual behavior."
+    },
+    {
+      "id": "D",
+      "key": "discretion",
+      "name": "Discretion",
+      "definition": "Prioritization of institutional rules over personal judgment."
+    },
+    {
+      "id": "T",
+      "key": "transparency",
+      "name": "Transparency",
+      "definition": "Willingness to disclose personal information to institutional authorities."
+    }
+  ],
+  "question_order": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08"
+  ],
+  "score_match": 1,
+  "score_mismatch": 0,
+  "profile_aligned_score": 2,
+  "decision": {
+    "permitted_total_min": 5
+  }
+}

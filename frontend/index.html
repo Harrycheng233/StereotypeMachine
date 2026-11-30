@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F4F4EF"><title>Bureau of Classification — FORM BE–08</title>
+<link rel="preload" href="/static/assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/assets/fonts/IBMPlexSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/styles.css"></head>
+<body class="exhibition" data-screen="standby">
+<header class="site-header"><a class="institution" href="/" aria-label="Bureau of Classification home">
+<svg class="institution-mark" viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M0 0h24v8H8v16H0zM16 16h24v24H16v-8h16v-8H16z"/></svg>
+<span>Bureau of<br>Classification</span></a><div class="header-register"><span class="mono">Office of entry control — FORM BE–08</span></div></header>
+<main id="exhibition" class="stage" aria-busy="true">
+<section id="standby" class="screen welcome-screen" aria-labelledby="welcome-title">
+<h1 id="welcome-title" class="welcome-title">Behavioral<br>Admissibility<br><span class="welcome-last-line">Assessment<span id="welcomeEye" class="title-eye" aria-hidden="true"><svg viewBox="0 0 160 120"><path d="M8 60C44 8 116 8 152 60C116 112 44 112 8 60Z" fill="none" stroke="currentColor" stroke-width="9"/><circle cx="80" cy="60" r="23" fill="currentColor"/></svg></span></span></h1>
+<div class="welcome-bottom">
+<button id="start" class="action-primary" disabled><span>START</span><span aria-hidden="true">↗</span></button></div>
+</section>
+<section id="intro" class="screen processing-screen intro-screen" aria-labelledby="introTitle" hidden>
+<div class="process-meta mono"><span>Assessment preparation</span><span>FORM BE–08</span></div>
+<div class="process-body"><div class="process-target" aria-hidden="true"><i></i><i></i><i></i><i></i><span>+</span></div><h1 id="introTitle">Initializing assessment.</h1></div>
+<div class="process-data"><p class="mono">Awaiting responses</p><p class="process-binary">— — — — — — — —</p></div><p class="process-foot mono">Please remain at this station.</p></section>
+<section id="questionnaire" class="screen questionnaire-screen" aria-labelledby="question" hidden>
+<div class="question-top"><span id="progress" class="mono">01 / 08</span><div id="questionProgress" class="question-progress" role="progressbar" aria-label="Assessment progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"></div></div>
+<div class="question-body"><h1 id="question" class="question-title" tabindex="-1"></h1></div>
+<div class="answer-row"><button id="yes" class="answer" disabled><span>Yes</span><span class="answer-arrow" aria-hidden="true">↗</span></button><button id="no" class="answer" disabled><span>No</span><span class="answer-arrow" aria-hidden="true">↗</span></button></div>
+<div class="question-bottom"><button id="back" class="action-text" disabled>← Previous question</button></div></section>
+<section id="awaiting" class="screen encoding-screen" aria-labelledby="inspection-title" hidden>
+<div class="inspection-heading"><h1 id="inspection-title">Present for inspection.</h1><p id="inspectionStatus" class="mono" role="status">Preparing inspection.</p></div>
+<div class="code-viewport"><div id="pattern" class="optical" aria-label="Optical inspection form"></div><p id="preparing" class="mono">Preparing inspection.</p></div>
+<div class="inspection-bottom mono"><span>Keep the form in view.</span><span>Awaiting verification</span></div></section>
+<section id="processing" class="screen processing-screen" aria-labelledby="processingTitle" hidden>
+<div class="process-meta mono"><span>Verification in progress</span><span id="processingStep">01 / 03</span></div>
+<div class="process-body"><div class="process-target" aria-hidden="true"><i></i><i></i><i></i><i></i><span>+</span></div><h1 id="processingTitle">Decoding input.</h1></div>
+<div class="process-data"><p class="mono">Received sequence</p><p id="processingBinary" class="process-binary">— — — — — — — —</p></div><p class="process-foot mono">Please remain at this station.</p></section>
+<section id="result" class="screen result-screen" aria-labelledby="resultLabel" hidden>
+<div class="result-meta mono"><span>Assigned classification</span><span id="profile"></span></div>
+<div class="classification-column"><h1 id="resultLabel" class="classification-title" tabindex="-1"></h1><p id="description" class="classification-description"></p><div id="dimensions" class="dimension-grid" aria-label="Behavioral dimensions"></div></div>
+<div id="decisionBlock" class="judgment-column"><div class="judgment-heading"><span class="mono">Admission decision</span><span id="decisionSymbol" aria-hidden="true">↗</span></div><h2 id="decision" class="decision-title"></h2><p id="remark" class="administrative-remark"></p></div>
+<div class="result-bottom"><span id="recordId" class="mono"></span><button id="issue" class="action-primary" disabled><span>Issue document</span><span aria-hidden="true">↗</span></button></div></section>
+<section id="document" class="screen document-screen" aria-labelledby="documentTitle" hidden>
+<div class="document-heading"><h1 id="documentTitle" tabindex="-1">Your admission record.</h1><span class="mono">FORM BE–08 / Record issued</span></div>
+<div id="recordPreview" class="record-preview" aria-label="Admission record preview"></div>
+<div class="document-bottom"><div class="record-actions"><span class="mono">Save record</span><button class="action-text" data-format="svg">SVG ↗</button><button class="action-text" data-format="png">PNG ↗</button><button class="action-text" data-format="pdf">PDF ↗</button><button id="print" class="action-text">Print record ↗</button><span id="exportStatus" class="mono" role="status"></span></div><button id="next" class="action-primary" disabled><span>Next applicant</span><span aria-hidden="true">↗</span></button></div>
+</section>
+<div class="notice-row"><p id="error" role="alert"></p><span id="previewMark" class="preview-mark mono" hidden>Preview / Not an issued record</span><button id="retry" class="action-text" hidden>Try again ↗</button></div>
+</main>
+<div class="restart-control"><button id="reset" class="action-text" disabled>Restart ↗</button></div>
+<script type="module" src="/static/js/app.js"></script></body></html>

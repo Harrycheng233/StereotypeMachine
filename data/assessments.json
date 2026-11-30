@@ -1,0 +1,55 @@
+{
+  "version": "be08-v2",
+  "statuses": {
+    "0": {
+      "status": "Divergent",
+      "interpretation": "Divergent from institutional expectations."
+    },
+    "1": {
+      "status": "Conditional",
+      "interpretation": "Partially aligned with institutional expectations."
+    },
+    "2": {
+      "status": "Aligned",
+      "interpretation": "Fully aligned with institutional expectations."
+    }
+  },
+  "dimensions": {
+    "compliance": {
+      "0": "Subject demonstrates resistance to established procedures.",
+      "1": "Subject exhibits selective procedural compliance.",
+      "2": "Subject consistently adheres to established procedures."
+    },
+    "predictability": {
+      "0": "Behavioral patterns resist standardized prediction.",
+      "1": "Subject exhibits partially predictable behavioral patterns.",
+      "2": "Subject maintains predictable behavioral patterns."
+    },
+    "discretion": {
+      "0": "Subject frequently prioritizes personal judgment over prescribed rules.",
+      "1": "Subject exercises conditional personal discretion.",
+      "2": "Subject prioritizes institutional rules over personal discretion."
+    },
+    "transparency": {
+      "0": "Subject retains substantial personal information outside institutional oversight.",
+      "1": "Subject provides selective behavioral disclosure.",
+      "2": "Subject demonstrates willingness to disclose personal reasoning."
+    }
+  },
+  "decisions": {
+    "permitted": {
+      "decision": "ENTRY PERMITTED",
+      "text": [
+        "Your behavior falls within acceptable institutional parameters.",
+        "You are authorized to proceed."
+      ]
+    },
+    "denied": {
+      "decision": "ENTRY DENIED",
+      "text": [
+        "Your behavioral profile does not meet current admission requirements.",
+        "There is nothing wrong with your personality. It simply does not meet our current admission requirements."
+      ]
+    }
+  }
+}
